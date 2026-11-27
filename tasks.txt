@@ -1,0 +1,13 @@
+mlondi, Debug task_manager.py, Fix bugs in task_manager.py, 11 Nov 2026, 05 Dec 2026, Yes
+sphiwe, Register Users with task_manager.py, Use task_manager.py to add the usernames and passwords for all team members that will be using this program., 10 Oct 2019, 29 Nov 2026, No
+admin, Assign initial tasks, Use task_manager.py to assign each team member with appropriate tasks, 10 Oct 2019, 25 Oct 2019, Yes
+admin, Register Users with task_manager.py, Use task_manager.py to add the usernames and passwords for all team members that will be using this program., 10 Oct 2019, 20 Oct 2019, No
+admin, Assign initial tasks, Use task_manager.py to assign each team member with appropriate tasks., 10 Oct 2019, 25 Oct 2019, Yes
+sipho, Complete project documentation, Write documentation explaining how the project works and how users can operate it., 20 Nov 2026, 23 Nov 2026, Yes
+sipho, Review project requirements, Review the project requirements and identify any missing functionality., 21 Nov 2026, 24 Nov 2026, Yes
+admin, Test task manager functionality, Test task creation and task assignment and task editing and task viewing and task completion features., 24 Nov 2026, 28 Nov 2026, Yes
+mlondi, Organise project files, Review the project folder and organise all files into appropriate folders., 24 Nov 2026, 29 Nov 2026, No
+sphiwe, Prepare project progress report, Compile a report showing completed tasks and outstanding tasks., 25 Nov 2026, 02 Dec 2026, No
+sipho, Review team progress, Check the progress of all team members and update task statuses where necessary., 25 Nov 2026, 02 Dec 2026, No
+sphiwe, Pack books from the truck, Collect books and pack it to storeroom, 27 Nov 2026, 31 Dec 2026, No
+mlondi, Teach mathematics, Explain introduction to hyperbolic function., 27 Nov 2026, 30 Nov 2026, Yes

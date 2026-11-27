@@ -1,0 +1,45 @@
+Total number of tasks tracked: 11
+Total registered users: 6
+
+Username: admin
+Total tasks assigned: 5
+Percentage of all system tasks: 45.45%
+Percentage of tasks completed: 40.00%
+Percentage of tasks incomplete: 60.00%
+Percentage of incomplete and overdue tasks: 40.00%
+
+Username: mlondi
+Total tasks assigned: 3
+Percentage of all system tasks: 27.27%
+Percentage of tasks completed: 33.33%
+Percentage of tasks incomplete: 66.67%
+Percentage of incomplete and overdue tasks: 0.00%
+
+Username: sipho
+Total tasks assigned: 3
+Percentage of all system tasks: 27.27%
+Percentage of tasks completed: 66.67%
+Percentage of tasks incomplete: 33.33%
+Percentage of incomplete and overdue tasks: 0.00%
+
+Username: slondiwe
+Total tasks assigned: 0
+Percentage of all system tasks: 0.00%
+Percentage of tasks completed: 0.00%
+Percentage of tasks incomplete: 0.00%
+Percentage of incomplete and overdue tasks: 0.00%
+
+Username: kuhlekonke
+Total tasks assigned: 0
+Percentage of all system tasks: 0.00%
+Percentage of tasks completed: 0.00%
+Percentage of tasks incomplete: 0.00%
+Percentage of incomplete and overdue tasks: 0.00%
+
+Username: zinhle
+Total tasks assigned: 0
+Percentage of all system tasks: 0.00%
+Percentage of tasks completed: 0.00%
+Percentage of tasks incomplete: 0.00%
+Percentage of incomplete and overdue tasks: 0.00%
+

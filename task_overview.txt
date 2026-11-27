@@ -1,0 +1,6 @@
+Total tasks generated: 11
+Total completed tasks: 5
+Total uncompleted tasks: 6
+Total incomplete and overdue tasks: 2
+Percentage of incomplete tasks: 54.55%
+Percentage of overdue tasks: 18.18%
